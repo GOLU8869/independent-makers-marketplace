@@ -1,0 +1,2 @@
+package edu.sst.independentmakersmarketplace.dto;
+public class ProductReplaceRequest { String name; String description; java.util.List<String> tags; Long ownerId; public ProductReplaceRequest(){} public String getName(){return name;} public void setName(String v){name=v;} public String getDescription(){return description;} public void setDescription(String v){description=v;} public java.util.List<String> getTags(){return tags;} public void setTags(java.util.List<String> v){tags=v;} public Long getOwnerId(){return ownerId;} public void setOwnerId(Long v){ownerId=v;} }
